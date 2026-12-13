@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Weights"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:id="@+id/progressTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Progress Summary"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/startingWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Starting Weight: --"
+            android:textSize="16sp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/currentWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Current Weight: --"
+            android:textSize="16sp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/weightChangeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weight Change: --"
+            android:textSize="16sp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/goalWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Goal Weight: --"
+            android:textSize="16sp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/goalProgressText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Goal Progress: --"
+            android:textSize="16sp"
+            android:paddingBottom="6dp" />
+
+        <TextView
+            android:id="@+id/averageWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Average Weight: --"
+            android:textSize="16sp"
+            android:paddingBottom="16dp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:background="#DDDDDD">
+
+            <TextView
+                android:id="@+id/headerDate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Date"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/headerWeight"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Weight"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/headerGoalWeight"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Goal Weight"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"
+                android:text="" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/weightContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/addWeightButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Daily Weight"
+            android:layout_marginTop="24dp" />
+
+        <Button
+            android:id="@+id/smsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage SMS Permissions"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>
+
+
+
