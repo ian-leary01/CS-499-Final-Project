@@ -6,17 +6,17 @@ my Computer Science ePortfolio.
 ## Software Design and Engineering
 
 **Artifact** Weight Tracking Application
--Original Version: 'Original-Weight-Tracker'
--Enhanced Version: 'Enhanced-Weight-Tracker'
+- Original Version: 'Original-Weight-Tracker'
+- Enhanced Version: 'Enhanced-Weight-Tracker'
 
 ## Algorithms and Data Structures
 
 **Artifact** Course Planner Application
--Original version: 'Original-Course-Planner'
--Enhanced version: 'Enhanced-Course-Planner'
+- Original version: 'Original-Course-Planner'
+- Enhanced version: 'Enhanced-Course-Planner'
 
 ## Databases
 
 **Artifact** Weight Tracking Application
--Original Version: 'Original-Weight-Tracker'
--Enhanced Version: 'Enhanced-Weight-Tracker'
+- Original Version: 'Original-Weight-Tracker'
+- Enhanced Version: 'Enhanced-Weight-Tracker'
